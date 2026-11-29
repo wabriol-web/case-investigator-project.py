@@ -28,47 +28,91 @@ CASEFILE // ZERO is a lightweight, command-line Python tracker built to log ever
 # Sample
 
  Welcome to the Case Investigator Project!
+ 
  Add Cases, Suspect People, View Current Investigations, And Make Clarifications.
+ 
  |-- MAIN MENU --|
+ 
  (1) Add an investigation case
+ 
  (2) Manage cases and suspects
+ 
  (3) Credits
+ 
  (0) Exit
+ 
  > 1
+
  |-- ADD INVESTIGATION CASE --|
+ 
  Enter new investigation case: (0 to exit) Missing Cheeseburger
+ 
  Case Missing Cheeseburger added at 11/29/2026 10:00:16
+ 
  |-- MAIN MENU --|
+ 
  (1) Add an investigation case
+ 
  (2) Manage cases and suspects
+ 
  (3) Credits
+ 
  (0) Exit
+ 
  > 2
+
  |-- CASES AND SUSPECTS --|
+ 
  (1) Display cases
+ 
  (2) Add a suspect to a case
+ 
  (3) Display suspects
+ 
  (0) Go back
+ 
  > 2
+
  Enter the case name: Missing Cheeseburger
+ 
  Enter the suspect's name: Willen Bulao
+ 
  |-- CASES AND SUSPECTS --|
+ 
  (1) Display cases
+ 
  (2) Add a suspect to a case
+ 
  (3) Display suspects
+ 
  (0) Go back
+ 
  > 3
+
  1. Missing Cheeseburger -> Willen Bulao
+    
  |-- CASES AND SUSPECTS --|
+ 
  (1) Display cases
+ 
  (2) Add a suspect to a case
+ 
  (3) Display suspects
+ 
  (0) Go back
+ 
  > 0
+
  |-- MAIN MENU --|
+ 
  (1) Add an investigation case
+ 
  (2) Manage cases and suspects
+ 
  (3) Credits
+ 
  (0) Exit
+ 
  > 0
+
  Program closed. See you soon!
