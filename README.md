@@ -11,12 +11,18 @@ CASEFILE // ZERO is a lightweight, command-line Python tracker built to log ever
 1. Run the script in any Python environment (e.g., Programiz).
 2. Navigate the Main Menu by typing a number and pressing Enter:
   ~ 1 - Add an investigation case: Enter a unique name for the case (or enter 0 to cancel).
+  
   ~ 2 - Manage cases and suspects: Opens a submenu where you can:
+  
       1 - View all numbered cases currently logged.
+      
       2 - Assign a suspect to an existing case by typing the exact case name followed by the suspect's name.
+      
       3 - View the complete list of suspects and their linked cases.
+      
       0 - Return to the Main Menu.
   ~ 3 - Credits: View the project creators (Willen Abriol, Xavier Lleva, and Ramon Bulao).
+  
   ~ 0 - Exit: Close the application.
 
 # Sample
