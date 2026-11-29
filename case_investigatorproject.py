@@ -1,3 +1,4 @@
+# THIS PROGRAM WAS ONLY MADE TO OUTLINE THE README FILE. IT IS NOT INCLUDED IN MILESTONE 1.
 #Willen Abriol, Xavier Lleva, Ramon Bulao
 #Case Investigator Project
 #8 Ilang-Ilang
