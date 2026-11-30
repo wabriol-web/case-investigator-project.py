@@ -125,7 +125,7 @@ Enter case ID or name to conclude: Missing Cheeseburger
 
 Enter final verdict: Willen admitted he ate it by mistake.
 
-Case #1 'Missing Cheeseburger' marked as CONCLUDED at 11/29/26 10:15:42.
+Case #1 'Missing Cheeseburger' marked as CONCLUDED at 11/29/2026 10:15:42.
 
 |-- MANAGE CASES --|
 
@@ -159,7 +159,7 @@ Case #1 'Missing Cheeseburger' marked as CONCLUDED at 11/29/26 10:15:42.
 
 > 3
 
-|-- SEARCH & CONNCECTIONS --|
+|-- SEARCH & CONNECTIONS --|
 
 (1) Search for cases by keyword
 
@@ -175,7 +175,7 @@ Case #1 'Missing Cheeseburger' marked as CONCLUDED at 11/29/26 10:15:42.
 
 *Case #1: Missing Cheeseburger (concluded)
 
-*Case #2: Missing Fries (open)
+*Case #2: Missing Fries (open)  '''Assumming Case #2 'Missing Fries' was previously logged'''
 
 |-- SEARCH & CONNCECTIONS --|
 
@@ -190,7 +190,7 @@ Case #1 'Missing Cheeseburger' marked as CONCLUDED at 11/29/26 10:15:42.
 |-- MAIN MENU --|
 (1) Add an investigation case
 
-(2) Manage cases, suspects & clues
+(2) Manage cases and suspects
 
 (3) Search & find connections
 
@@ -218,7 +218,7 @@ Top Repeat Suspect: Willen Bulao (2 cases)
 
 (1) Add an investigation case
 
-(2) Manage cases, suspects & clues
+(2) Manage cases and suspects
 
 (3) Search & find connections
 
