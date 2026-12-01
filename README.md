@@ -1,7 +1,10 @@
 # CASEFILE//ZERO
 CASEFILE // ZERO is a lightweight, command-line Python tracker built to log everyday incidents, link suspects to active cases, and keep records organized with automatic timestamps. Whether tracking a missing wallet, damaged personal items, or smaller day-to-day disputes, it turns scattered notes into a clear, structured log right inside the terminal.
 
-# Features
+## Problem Statement
+Students frequently misplace personal belongings, lend items, or encounter minor everyday disputes without an organized way to track timelines, witnesses, and clues. CASEFILE // ZERO solves this by providing a structured investigation log that tracks cases from start to resolution and highlights recurring patterns.
+
+## Features
 - Automatically captures and displays the exact date and time (MM/DD/YYYY HH:MM:SS) whenever a new investigation case is created.
 - Links suspects directly to existing cases (formatted as Case Name -> Suspect Name) to maintain clear connections between incidents and individuals.
 - Prevents duplicate case entries, empty case or suspect names, and registering suspects to non-existent cases.
@@ -9,22 +12,28 @@ CASEFILE // ZERO is a lightweight, command-line Python tracker built to log ever
 - Allows user to add clues, find multiple patterns in some suspects, and link two cases together.
 - Keeps your account safe by adding a log in/sign in feature, and saves your data using JSON files.
 
+## Repository Structure
+- `docs/` - Project proposal drafts, wireframes, planning documents.
+- `src/` - Project source code for CASEFILE // ZERO.
+- `data/` - JSON files (`users.json`, `cases.json`) for data storage.
+  
 # How To Use
 1. Run the script in any Python environment (e.g., Programiz).
-2. Navigate the Main Menu by typing a number and pressing Enter:
-  ~ 1 - Add an investigation case: Enter a unique name for the case (or enter 0 to cancel).
   
-  ~ 2 - Manage cases and suspects: Opens a submenu where you can:
-  
-      1 - View all numbered cases currently logged.
-      
-      2 - Assign a suspect to an existing case by typing the exact case name followed by the suspect's name.
-      
-      3 - View the complete list of suspects and their linked cases.
-      
-      0 - Return to the Main Menu.
-  ~ 3 - Credits: View the project creators (Willen Abriol, Xavier Lleva, and Ramon Bulao).
-  
-  ~ 0 - Exit: Close the application.
-    
+2. **Home Menu:** Choose (1) to sign in, (2) to create an account, or (0) to exit.
+   
+3. **Main Menu:** Navigate by typing a number and pressing Enter:
+   
+   (1) `Add an investigation case`: Enter a unique case title and category
+   
+   (2) `Manage cases and suspects`:Open a submenu to display/filter cases, add suspects, attach clues, conclude a case with a verdict, or delete a case.
+   
+   (3) `Search & find connections`: Search cases by keyword or scan for repeat suspects or linked cases.
+   
+   (4) `Case statistics & summary`: View rates, breakdowns, and suspect trends.
+   
+   (5) `Credits`: View project creators.
+   
+   (0) `Log out`: Save your data to JSON and return to the Home Menu.
 
+**Sample Program is attached in another file.**
