@@ -1,8 +1,10 @@
 # CASEFILE//ZERO
 CASEFILE // ZERO is a lightweight, command-line Python tracker built to log everyday incidents, link suspects to active cases, and keep records organized with automatic timestamps. Whether tracking a missing wallet, damaged personal items, or smaller day-to-day disputes, it turns scattered notes into a clear, structured log right inside the terminal.
 
+
 ## Problem Statement
 Students frequently misplace personal belongings, lend items, or encounter minor everyday disputes without an organized way to track timelines, witnesses, and clues. CASEFILE // ZERO solves this by providing a structured investigation log that tracks cases from start to resolution and highlights recurring patterns.
+
 
 ## Features
 - Automatically captures and displays the exact date and time (MM/DD/YYYY HH:MM:SS) whenever a new investigation case is created.
@@ -12,10 +14,12 @@ Students frequently misplace personal belongings, lend items, or encounter minor
 - Allows user to add clues, find multiple patterns in some suspects, and link two cases together.
 - Keeps your account safe by adding a log in/sign in feature, and saves your data using JSON files.
 
+
 ## Repository Structure
 - `docs/` - Project proposal drafts, wireframes, planning documents.
 - `src/` - Project source code for CASEFILE // ZERO.
 - `data/` - JSON files (`users.json`, `cases.json`) for data storage.
+
   
 # How To Use
 1. Run the script in any Python environment (e.g., Programiz).
@@ -37,3 +41,27 @@ Students frequently misplace personal belongings, lend items, or encounter minor
    (0) `Log out`: Save your data to JSON and return to the Home Menu.
 
 **Sample Program is attached in another file.**
+
+
+## Peer Evaluation
+**Willen A. Abriol**: Came up with the case investigator project idea and created the sample program file.
+
+**Xavier Andrew G. Lleva**: Came up with the title, added it's features and description, and created the README.md file
+
+**Ramon Gabriel Sd. Bulao**: Came up with why it would be useful to not only detectives or police officers, but also to normal civilians and students, and created the wireframe.
+
+Overall: We were able to coordinate properly and finish Milestone 1 through teamwork.
+
+Scoring:
+
+Willen- 10/10
+
+Xavier- 10/10
+
+Ramon- 10/10
+
+## Authors
+
+Willen A. Abriol, Ramon Gabriel Sd. Bulao, Xavier Andrew G. Lleva
+
+8 Ilang-Ilang
